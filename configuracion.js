@@ -7,7 +7,7 @@ window.CLUB = {
 
   // Número de WhatsApp del club, con 591 delante y sin espacios ni signos.
   // Ejemplo: "59170000000". Vacío = no aparece el botón «Seguir por WhatsApp».
-  whatsapp: "",
+  whatsapp: "59170201606",
 
   // Dirección que da Google al conectar la hoja «Solicitudes». Termina en /exec.
   hojaDeDatos: "https://script.google.com/macros/s/AKfycbxPfsEcnH0N1CKqEmlNNUYdgy7I82c__izhPCFs04F0nYZquNBBpPkxBtxG7uGOs20/exec",
