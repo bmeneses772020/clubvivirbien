@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vivir Bien | Club de día para personas mayores en Santa Cruz</title>
+<meta name="description" content="Club de día para personas mayores en Santa Cruz de la Sierra. Movimiento, memoria, arte y amigos, de lunes a viernes. La primera visita es gratuita.">
+<meta name="theme-color" content="#00521a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_BO">
+<meta property="og:site_name" content="Club Vivir Bien">
+<meta property="og:title" content="¿Qué estará haciendo tu mamá a las 3 de la tarde?">
+<meta property="og:description" content="Club de día para personas mayores en Santa Cruz de la Sierra. Movimiento, memoria, arte y amigos, de lunes a viernes. La primera visita es gratuita.">
+<meta property="og:image" content="https://bmeneses772020.github.io/clubvivirbien/img/compartir.jpg">
+<meta property="og:url" content="https://bmeneses772020.github.io/clubvivirbien/">
+<link rel="canonical" href="https://bmeneses772020.github.io/clubvivirbien/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="preload" href="letras/letra-titulos.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="img/fotos/portada.jpg" as="image" imagesrcset="img/fotos/portada-800.jpg 533w, img/fotos/portada.jpg 933w" imagesizes="(min-width:900px) 52vw, 100vw">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Club de Bienestar y Longevidad Vivir Bien","description":"Club de día para personas mayores.","address":{"@type":"PostalAddress","streetAddress":"Barrio 24 de Septiembre, calle 6, N.º 15","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.817424,"longitude":-63.1297605}}
+</script>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header class="banda cabecera">
+  <a href="#inicio" class="marca"><img src="img/logo.png" width="520" height="349" alt="Club de Bienestar y Longevidad Vivir Bien, inicio"></a>
+  <button id="abrir-menu" class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="#dia">Un día en el club</a>
+    <a href="#seguridad">Seguridad</a>
+    <a href="#espacios">Espacios</a>
+    <a href="#planes">Planes</a>
+    <a href="#preguntas">Preguntas</a>
+    <a class="boton oscuro" href="#visita">Reservar visita</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section id="inicio" class="portada">
+  <div class="portada-texto">
+    <h1><span>Son las 3 de la tarde.</span> ¿Qué estará haciendo tu mamá?</h1>
+    <p>Ella o tu papá podrían estar moviéndose, aprendiendo y riéndose con amigos. Somos un club de día para personas mayores en Santa Cruz: vienen, disfrutan y por la tarde vuelven a su casa.</p>
+    <div class="fila">
+      <a class="boton oscuro" href="#visita">Reservar una visita gratuita</a>
+      <a class="enlace" href="#dia">Ver un día en el club</a>
+    </div>
+    <p class="pronto" data-estado="antes"><b>Muy pronto abrimos.</b> Estamos terminando los permisos.</p>
+  </div>
+  <figure>
+    <img src="img/fotos/portada.jpg" srcset="img/fotos/portada-800.jpg 533w, img/fotos/portada.jpg 933w" sizes="(min-width:900px) 52vw, 100vw" width="933" height="1400" fetchpriority="high" alt="Una mujer y un hombre mayores abrazados y sonrientes en un jardín">
+    <figcaption>Imagen de referencia</figcaption>
+  </figure>
+</section>
+
+<dl class="banda datos">
+  <div><dt>Hasta 15 personas</dt><dd>para conocer a cada una por su nombre</dd></div>
+  <div><dt>De lunes a viernes</dt><dd>de 8:00 a 18:00, y nadie se queda a dormir</dd></div>
+  <div><dt>Un plan para cada uno</dt><dd>según lo que disfruta y necesita</dd></div>
+</dl>
+
+<section id="dia" class="dia">
+  <div class="banda dia-dentro">
+    <div>
+      <h2>Mueve la hora y mira cómo es un día</h2>
+      <p>Un poco de todo: cuerpo, memoria, ánimo, amistad, alimentación y economía de la casa.</p>
+      <div class="control">
+        <label id="titulo-hora" for="hora">Son las 3 de la tarde.</label>
+        <input id="hora" type="range" min="8" max="18" step="0.5" value="15">
+        <div class="marcas" aria-hidden="true"><span>8:00</span><span>13:00</span><span>18:00</span></div>
+      </div>
+      <div class="ahora" aria-live="polite">
+        <strong id="actividad">Aprender algo nuevo</strong>
+        <span id="actividad-detalle">Talleres de memoria, economía de la casa y buena alimentación. De 14:00 a 16:30.</span>
+      </div>
+    </div>
+    <figure>
+      <img id="foto-hora" src="img/fotos/domino.jpg" width="1000" height="615" loading="lazy" alt="Mujeres mayores jugando dominó">
+      <figcaption>Imagen de referencia</figcaption>
+    </figure>
+  </div>
+  <div class="escena" aria-hidden="true"><div class="sol"></div><svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <g id="persona"><circle cy="-88" r="21"/><path d="M-62-84C-34-66-16-58 0-58S34-66 62-84C38-52 24-18 15 62H4L0 18-4 62H-15C-24-18-38-52-62-84Z"/></g>
+        <path id="hoja" d="M0 0C-46-34-52-92 0-150 52-92 46-34 0 0Z"/>
+      </defs>
+      <path fill="#cdeba6" d="M0 250C180 170 360 190 560 232S980 150 1200 214V400H0Z"/>
+      <path fill="#8edb1a" d="M0 306C210 226 420 262 640 280S1010 218 1200 262V400H0Z"/>
+      <g transform="translate(322 296)">
+        <path fill="#fff" d="M0 0V-104H190V0Z"/><path fill="#dcecd0" d="M128 0V-104H190V0Z"/>
+        <path fill="#00521a" d="M-20-100 95-176 210-100V-88H-20Z"/><path fill="#003d13" d="M95-176 210-100V-88H128Z"/>
+        <path fill="#1f8a12" d="M76 0V-62Q95-82 114-62V0Z"/><circle cx="107" cy="-30" r="3" fill="#fff"/>
+        <path class="ventana" d="M18-70H56V-34H18Z"/><path class="ventana" d="M140-70H172V-34H140Z"/>
+      </g>
+      <g fill="#1f8a12"><use href="#hoja" transform="translate(292 312) rotate(-24) scale(.8)"/><use href="#hoja" transform="translate(292 312) rotate(22) scale(.7)" fill="#2ea31c"/><use href="#hoja" transform="translate(292 312) scale(.98)" fill="#00521a"/></g>
+      <g fill="#1f8a12"><use href="#hoja" transform="translate(930 306) rotate(-30) scale(.8)"/><use href="#hoja" transform="translate(930 306) rotate(28) scale(.82)" fill="#2ea31c"/><use href="#hoja" transform="translate(930 306) scale(1.12)" fill="#00521a"/></g>
+      <path fill="#1f8a12" d="M0 350C250 296 470 318 700 322S1040 290 1200 318V400H0Z"/>
+      <g fill="#00521a"><use href="#persona" transform="translate(604 286)"/><use href="#persona" transform="translate(716 300) scale(1.12)" fill="#003d13"/><use href="#persona" transform="translate(834 290) scale(.96)"/></g>
+      <path fill="#00521a" d="M0 384C300 346 560 354 800 360S1080 350 1200 364V401H0Z"/>
+    </svg></div>
+</section>
+
+<section id="seguridad" class="banda oscuro-fondo">
+  <h2>Trabaja con tranquilidad. Nosotros estamos pendientes</h2>
+  <div class="cuidado">
+    <ul class="promesas">
+      <li><h3>Conocemos a cada persona antes de empezar</h3><p>Hacemos una evaluación inicial: salud, alergias, medicamentos, gustos y lo que necesita para estar bien.</p></li>
+      <li><h3>Solo sale con quien tú autorizas</h3><p>Anotamos la hora de llegada y de salida, y comprobamos quién viene a buscar a tu familiar.</p></li>
+      <li><h3>Si se siente mal, te avisamos de inmediato</h3><p>Cada persona tiene su ficha de emergencia. En la visita te mostramos cómo actuamos.</p></li>
+      <li><h3>Un equipo con responsables por área</h3><p>Bienestar físico, psicología, memoria, recreación, nutrición y salud. Los reconocerás por el uniforme verde.</p></li>
+    </ul>
+    <figure class="uniforme">
+      <img src="img/uniforme.jpg" width="350" height="470" loading="lazy" alt="Dos personas con el uniforme verde del club, con el logo en el pecho">
+      <figcaption>Imagen de referencia del uniforme</figcaption>
+    </figure>
+  </div>
+  <ul id="equipo" class="personas" hidden></ul>
+</section>
+
+<section class="banda lima">
+  <div class="dos">
+    <div>
+      <h2>Cada viernes sabrás cómo estuvo su semana</h2>
+      <p class="grande">Las familias del plan semanal o mensual reciben un reporte corto y claro. Así, el fin de semana hay de qué conversar.</p>
+    </div>
+    <article class="reporte" aria-label="Ejemplo de reporte semanal">
+      <header><h3>Reporte de la semana</h3><span>Ejemplo</span></header>
+      <dl>
+        <div><dt>Ánimo</dt><dd>Conversó y se rio mucho</dd></div>
+        <div><dt>Actividades</dt><dd>Movimiento, memoria y pintura</dd></div>
+        <div><dt>Lo que más le gustó</dt><dd>Contar historias de su barrio</dd></div>
+        <div><dt>Para el fin de semana</dt><dd>Mirar juntos fotos antiguas</dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section id="espacios" class="banda claro">
+  <h2>Un lugar para crear, conversar y comer algo rico</h2>
+  <ul class="espacios">
+    <li><img src="img/fotos/taller.jpg" width="900" height="1053" loading="lazy" alt="Taller de manualidades con pinturas sobre la mesa"><h3>Manualidades</h3><p>Mesas para pintar, armar y crear algo que se pueda llevar a casa.</p></li>
+    <li><img src="img/fotos/abrazo.jpg" width="1000" height="813" loading="lazy" alt="Dos mujeres abrazadas y sonrientes en una sala de charlas"><h3>Charlas</h3><p>Una sala para aprender, preguntar y encontrarse con otras familias.</p></li>
+    <li><img src="img/fotos/parrilla.jpg" width="1000" height="563" loading="lazy" alt="Carne asándose en una parrilla"><h3>Snack</h3><p>Para comer y conversar. Los planes incluyen refrescos; la comida se compra aparte.</p></li>
+  </ul>
+  <p class="referencia">Imágenes de referencia. En la visita te mostramos cada espacio.</p>
+  <h3 class="subtitulo">Juegos y materiales que ponen la mente en movimiento</h3>
+  <ul class="materiales">
+    <li><svg viewBox="0 0 120 90" aria-hidden="true"><path fill="#8edb1a" transform="translate(26 12)" d="M0 0H12C9-9 23-9 20 0H32V12C41 9 41 23 32 20V32H0V20C9 23 9 9 0 12Z"/><path fill="#00521a" transform="translate(60 12)" d="M0 0H12C9-9 23-9 20 0H32V12C41 9 41 23 32 20V32H0V20C9 23 9 9 0 12Z"/><path fill="#1f8a12" transform="translate(26 46)" d="M0 0H12C9-9 23-9 20 0H32V12C41 9 41 23 32 20V32H0V20C9 23 9 9 0 12Z"/><path fill="#ffc928" transform="translate(68 50)" d="M0 0H12C9-9 23-9 20 0H32V12C41 9 41 23 32 20V32H0V20C9 23 9 9 0 12Z"/></svg><div><b>Rompecabezas</b> Atención y observación.</div></li>
+    <li><svg viewBox="0 0 120 90" aria-hidden="true"><g transform="translate(42 45) rotate(-14)"><rect x="-15" y="-30" width="30" height="60" rx="5" fill="#ffffff" stroke="#00521a" stroke-width="3"/><path d="M-10 0H10" stroke="#00521a" stroke-width="2.5"/><circle cx="-7" cy="-22" r="3.2" fill="#00521a"/><circle cx="7" cy="-8" r="3.2" fill="#00521a"/><circle cx="0" cy="15" r="3.2" fill="#00521a"/></g><g transform="translate(80 45) rotate(12)"><rect x="-15" y="-30" width="30" height="60" rx="5" fill="#ffffff" stroke="#00521a" stroke-width="3"/><path d="M-10 0H10" stroke="#00521a" stroke-width="2.5"/><circle cx="0" cy="-15" r="3.2" fill="#00521a"/><circle cx="-7" cy="8" r="3.2" fill="#00521a"/><circle cx="7" cy="22" r="3.2" fill="#00521a"/><circle cx="0" cy="15" r="3.2" fill="#00521a"/></g></svg><div><b>Dominó</b> Cálculo, turnos y conversación.</div></li>
+    <li><svg viewBox="0 0 120 90" aria-hidden="true"><g transform="translate(34 47) rotate(-8)"><rect x="-19" y="-27" width="38" height="54" rx="6" fill="#ffffff" stroke="#00521a" stroke-width="3"/><path fill="#8edb1a" d="M-11 11V-2Q-11-11-2-11H11V2Q11 11 2 11Z"/></g><g transform="translate(86 47) rotate(8)"><rect x="-19" y="-27" width="38" height="54" rx="6" fill="#ffffff" stroke="#00521a" stroke-width="3"/><path fill="#8edb1a" d="M-11 11V-2Q-11-11-2-11H11V2Q11 11 2 11Z"/></g><g transform="translate(60 41) rotate(0)"><rect x="-19" y="-27" width="38" height="54" rx="6" fill="#00521a" stroke="#00521a" stroke-width="3"/><path fill="#1f8a12" d="M-11 11V-2Q-11-11-2-11H11V2Q11 11 2 11Z"/></g></svg><div><b>Tarjetas de pares</b> Memoria y concentración.</div></li>
+    <li><svg viewBox="0 0 120 90" aria-hidden="true"><g transform="translate(40 48) rotate(-20)"><rect x="-19" y="-27" width="38" height="54" rx="6" fill="#ffffff" stroke="#00521a" stroke-width="3"/><path fill="#d6453d" d="M0 13C-22-1-11-15 0-6 11-15 22-1 0 13Z"/></g><g transform="translate(60 42) rotate(0)"><rect x="-19" y="-27" width="38" height="54" rx="6" fill="#ffffff" stroke="#00521a" stroke-width="3"/><path fill="#00521a" d="M0-14 10 0 0 14-10 0Z"/></g><g transform="translate(80 48) rotate(20)"><rect x="-19" y="-27" width="38" height="54" rx="6" fill="#ffffff" stroke="#00521a" stroke-width="3"/><path fill="#d6453d" d="M0 13C-22-1-11-15 0-6 11-15 22-1 0 13Z"/></g></svg><div><b>Cartas</b> Estrategia y atención.</div></li>
+    <li><svg viewBox="0 0 120 90" aria-hidden="true"><rect x="18" y="58" width="21" height="12" fill="#8edb1a"/><rect x="18" y="70" width="21" height="12" fill="#00521a"/><rect x="39" y="58" width="21" height="12" fill="#00521a"/><rect x="39" y="70" width="21" height="12" fill="#8edb1a"/><rect x="60" y="58" width="21" height="12" fill="#8edb1a"/><rect x="60" y="70" width="21" height="12" fill="#00521a"/><rect x="81" y="58" width="21" height="12" fill="#00521a"/><rect x="81" y="70" width="21" height="12" fill="#8edb1a"/><path fill="#1f8a12" d="M26 56Q38 42 34 30H50Q46 42 58 56Z"/><circle cx="42" cy="22" r="11" fill="#1f8a12"/><path fill="#00521a" d="M64 56Q74 40 72 26H68V12H75V17H80V12H88V17H93V12H100V26H96Q94 40 104 56Z"/></svg><div><b>Ajedrez y damas</b> Planificar y anticiparse.</div></li>
+    <li><svg viewBox="0 0 120 90" aria-hidden="true"><g transform="translate(30 32) rotate(-7)"><rect x="-16" y="-16" width="32" height="32" rx="6" fill="#00521a"/><text y="9" text-anchor="middle" font-size="25" font-weight="900" fill="#ffffff">V</text></g><g transform="translate(66 28) rotate(4)"><rect x="-16" y="-16" width="32" height="32" rx="6" fill="#8edb1a"/><text y="9" text-anchor="middle" font-size="25" font-weight="900" fill="#00521a">I</text></g><g transform="translate(50 64) rotate(5)"><rect x="-16" y="-16" width="32" height="32" rx="6" fill="#ffc928"/><text y="9" text-anchor="middle" font-size="25" font-weight="900" fill="#00521a">D</text></g><g transform="translate(88 60) rotate(-6)"><rect x="-16" y="-16" width="32" height="32" rx="6" fill="#1f8a12"/><text y="9" text-anchor="middle" font-size="25" font-weight="900" fill="#ffffff">A</text></g></svg><div><b>Letras y palabras</b> Lenguaje y vocabulario.</div></li>
+    <li><svg viewBox="0 0 120 90" aria-hidden="true"><rect x="20" y="10" width="80" height="70" rx="8" fill="#ffffff" stroke="#00521a" stroke-width="5"/><path d="M22 27H98" stroke="#00521a" stroke-width="2.5"/><circle cx="34" cy="27" r="7.5" fill="#8edb1a"/><circle cx="50" cy="27" r="7.5" fill="#8edb1a"/><circle cx="66" cy="27" r="7.5" fill="#8edb1a"/><path d="M22 45H98" stroke="#00521a" stroke-width="2.5"/><circle cx="34" cy="45" r="7.5" fill="#1f8a12"/><circle cx="72" cy="45" r="7.5" fill="#1f8a12"/><circle cx="87" cy="45" r="7.5" fill="#1f8a12"/><path d="M22 63H98" stroke="#00521a" stroke-width="2.5"/><circle cx="34" cy="63" r="7.5" fill="#ffc928"/><circle cx="50" cy="63" r="7.5" fill="#ffc928"/><circle cx="87" cy="63" r="7.5" fill="#ffc928"/></svg><div><b>Números y ábaco</b> Cálculo de todos los días.</div></li>
+    <li><svg viewBox="0 0 120 90" aria-hidden="true"><path fill="#00521a" d="M56 12C24 12 10 34 14 54S42 80 56 76C66 73 56 62 66 58S96 60 98 42 84 12 56 12Z"/><circle cx="36" cy="38" r="7" fill="#8edb1a"/><circle cx="54" cy="27" r="7" fill="#ffc928"/><circle cx="74" cy="32" r="7" fill="#d6453d"/><circle cx="34" cy="58" r="7" fill="#ffffff"/><path d="M108 14 72 70" stroke="#a8743a" stroke-width="6" stroke-linecap="round"/><path fill="#8edb1a" d="M76 60 66 80 82 66Z"/></svg><div><b>Pintura y arcilla</b> Creatividad y destreza de las manos.</div></li>
+  </ul>
+  <p class="nota">Son actividades para ejercitar la memoria, la atención y el lenguaje. No reemplazan un tratamiento médico.</p>
+</section>
+
+<section id="planes" class="banda palido">
+  <h2>Empieza por una actividad y después decides</h2>
+  <div id="planes-antes">
+    <ul class="opciones">
+      <li><b>Para probar</b>Una actividad suelta</li>
+      <li><b>Para algunos días</b>Medio día, día completo o varias actividades por semana</li>
+      <li class="destacado"><b>Para todos los días</b>De lunes a viernes, con plan individual y reporte</li>
+    </ul>
+    <p>Muy pronto publicaremos los precios aquí, completos y sin letra chica.</p>
+    <a class="boton oscuro" data-motivo="Aviso de apertura" href="#visita">Avísenme cuando abran</a>
+  </div>
+  <div id="planes-abierto" hidden>
+    <ul class="opciones" id="lista-precios"></ul>
+    <p id="otros-precios"></p>
+    <a class="boton oscuro" data-motivo="Elegir un plan" href="#visita">Ayúdenme a elegir</a>
+  </div>
+  <p class="nota">Todos los planes incluyen refrescos. La comida y el transporte se pagan aparte.</p>
+  <h3 class="subtitulo">Cómo empezar</h3>
+  <ol class="pasos">
+    <li><b>Escríbenos</b><span>Cuéntanos para quién sería.</span></li>
+    <li><b>Vengan de visita</b><span>Una actividad y un refresco, sin costo ni compromiso.</span></li>
+    <li><b>Conversamos</b><span>La evaluación nos dice si el club es el lugar adecuado.</span></li>
+    <li><b>Recibes un plan</b><span>En 48 horas, la propuesta por escrito.</span></li>
+  </ol>
+</section>
+
+<section id="domicilio" class="banda claro" data-si="mostrarDomicilio" hidden>
+  <div class="dos">
+    <div><h2>También cuidamos en tu casa</h2><p class="grande">Cuidado a domicilio desde 6 horas, con el respaldo del equipo del club.</p></div>
+    <div><p id="domicilio-precios"></p><a class="boton oscuro" data-motivo="Cuidado a domicilio" href="#visita">Consultar disponibilidad</a></div>
+  </div>
+</section>
+
+<section id="charlas" class="banda claro" data-si="mostrarCharlas">
+  <div class="dos">
+    <div>
+      <h2>Charlas gratuitas para familias que cuidan</h2>
+      <p class="grande">Una hora, de 18:00 a 19:00, con consejos que puedes usar esa misma noche.</p>
+      <p data-si="mostrarCena" hidden>Al terminar, cena a la parrilla a la venta.</p>
+      <div class="fila">
+        <a class="boton oscuro" data-motivo="Una charla gratuita" href="#visita">Quiero ir a una charla</a>
+        <a class="enlace" id="ir-consejos" href="consejos.html">Leer consejos para la familia</a>
+      </div>
+    </div>
+    <div>
+      <ul id="fechas" class="fechas" hidden></ul>
+      <div id="sin-fechas">
+        <h3>De qué hablaremos</h3>
+        <ul class="temas">
+          <li>Cómo evitar caídas en casa</li>
+          <li>¿Cómo saber si mamá o papá necesita compañía?</li>
+          <li>Ejercicios sencillos para la memoria</li>
+          <li>Cuidar sin agotarse</li>
+        </ul>
+        <p>Pronto publicaremos las primeras fechas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="preguntas" class="banda palido">
+  <div class="dos arriba">
+    <h2>Lo que las familias quieren saber</h2>
+    <div class="faq">
+    <details data-estado="antes"><summary>¿Ya están abiertos?</summary><p>Todavía no. Estamos terminando los permisos. Mientras tanto, puedes escribirnos para conocer el proyecto y acordar tu visita.</p></details>
+    <details><summary>¿Se queda a dormir?</summary><p>No. Viene por la mañana, participa y por la tarde vuelve a su casa.</p></details>
+    <details><summary>¿Y si mi mamá no quiere ir?</summary><p>Es normal dudar antes de probar. Vengan juntos un día, a una actividad que ya le guste. Después, ella decide.</p></details>
+    
+    <details><summary>¿Pueden recibir a alguien con problemas de memoria?</summary><p>Depende de cada persona. La evaluación inicial nos dice si podemos atenderla bien. Si no fuera así, te lo diremos con claridad. El club no reemplaza la atención médica.</p></details>
+    <details><summary>¿Incluye la comida?</summary><p>Los planes incluyen refrescos. La comida se compra aparte; así cada persona elige.</p></details>
+    <details><summary>¿Tienen transporte?</summary><p>Estamos organizando la ruta. Cuéntanos en qué barrio vives y te avisaremos cuando esté disponible. Se pagará aparte.</p></details>
+  </div>
+  </div>
+</section>
+
+<section id="visita" class="banda oscuro-fondo">
+  <div class="dos arriba">
+    <div>
+      <h2>Ven a conocernos. La primera visita es gratuita</h2>
+      <p class="grande">Trae a tu mamá o a tu papá. Prueben una actividad, compartan un refresco y pregunten todo.</p>
+      <address>
+        <b>Barrio 24 de Septiembre</b>
+        Calle 6, casa N.º 15, cerca de la radial 10<br>Santa Cruz de la Sierra, Bolivia
+        <a class="enlace" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=-17.817424%2C-63.1297605">Ver cómo llegar en el mapa</a>
+        <b><span data-estado="abierto" hidden>Horario</span><span data-estado="antes">Horario previsto</span></b>
+        Lunes a viernes, de 8:00 a 18:00
+      </address>
+    </div>
+    <form id="formulario">
+      <h3>Déjanos tus datos y te respondemos</h3>
+      <label for="motivo">¿Qué necesitas?</label>
+      <select id="motivo" name="motivo"><option>Una visita gratuita</option><option data-estado="antes">Aviso de apertura</option><option data-si="mostrarCharlas">Una charla gratuita</option><option>Elegir un plan</option><option data-si="mostrarDomicilio" hidden>Cuidado a domicilio</option></select>
+      <label for="nombre">Tu nombre</label>
+      <input id="nombre" name="nombre" autocomplete="name" maxlength="60" required>
+      <label for="celular">Tu celular</label>
+      <input id="celular" name="celular" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required>
+      <label for="quien">Es para</label>
+      <select id="quien" name="quien"><option>mi mamá</option><option>mi papá</option><option>mis padres</option><option>mí</option><option>otra persona</option></select>
+      <div id="solo-visita">
+        <label for="dia-visita">Día que prefieres</label>
+        <select id="dia-visita" name="dia"><option>cualquier día</option><option>lunes</option><option>martes</option><option>miércoles</option><option>jueves</option><option>viernes</option></select>
+        <label for="gusto">¿Qué le gusta hacer? <small>(opcional)</small></label>
+        <input id="gusto" name="gusto" maxlength="120" placeholder="Bailar, jugar cartas, conversar…">
+      </div>
+      <div class="trampa" aria-hidden="true"><label for="sitio">No llenes esta casilla</label><input id="sitio" name="sitio" tabindex="-1" autocomplete="off"></div>
+      <label class="acepta"><input id="acepta" name="acepta" type="checkbox" value="si" required><span>Acepto que el club guarde estos datos para responderme.</span></label>
+      <button id="enviar" class="boton lima-boton">Enviar</button>
+      <p id="aviso" role="status"></p>
+      <a id="seguir-wa" class="boton oscuro" target="_blank" rel="noopener" href="#visita" hidden>Seguir por WhatsApp</a>
+      <p class="nota">Se guardan en una hoja privada del club en Google. Puedes pedir que los borremos cuando quieras. Por favor, no escribas aquí información médica.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="banda pie">
+  <img src="img/logo-blanco.png" width="520" height="349" loading="lazy" alt="Club de Bienestar y Longevidad Vivir Bien. Vivir mejor, por más tiempo.">
+  <div>
+    <p>Club de Bienestar y Longevidad Vivir Bien<br>Barrio 24 de Septiembre, calle 6, N.º 15<br>Santa Cruz de la Sierra, Bolivia</p>
+    <p id="redes"></p>
+  </div>
+  <p>Fotos de referencia: Unsplash. Las personas retratadas no son clientes ni parte del equipo.<br>Refresco, almuerzo y frutas, recortadas: <a class="credito" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Meliska.jpg">Dobromila</a>, <a class="credito" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Grilled_chicken_thighs_with_ptitim_and_Israeli_salad.jpg">Liat Portal</a> y <a class="credito" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:DFC_2197_A_colorful_assortment_of_fresh_fruits_and_vegetables_-_apples_mango_dragon_fruit_kiwis_limes_bananas_and_more_-_arranged_on_a_wooden_crate.jpg">PattayaPatrol</a>, Wikimedia Commons, <a class="credito" target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>.<br><b>Tu privacidad.</b> Esta página no usa cookies. Lo que envías en el formulario se guarda en una hoja privada del club en Google y se usa solo para responderte. Puedes pedir que lo borremos cuando quieras.</p>
+</footer>
+
+<div id="barra" class="barra" hidden><a class="boton lima-boton" data-motivo="Una visita gratuita" href="#visita">Reservar visita gratuita</a></div>
+
+<script src="configuracion.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>
