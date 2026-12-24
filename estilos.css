@@ -36,15 +36,20 @@ p{margin:0;max-width:62ch}
 .cabecera nav a:not(.boton){color:var(--bosque);text-decoration:none;font-weight:700;font-size:18px;padding-block:12px}
 .cabecera nav a:not(.boton):hover{text-decoration:underline;text-underline-offset:6px}
 .cabecera .boton{min-height:46px;font-size:18px;padding-inline:20px}
+.cabecera .wa{order:1}
+.cabecera nav{margin-left:auto}
+.cabecera nav a{white-space:nowrap}
 .menu-boton{display:none;min-height:46px;padding:8px 20px;border:2px solid var(--bosque);border-radius:23px;background:#fff;color:var(--bosque);font:700 18px "Letra Vivir Bien",sans-serif}
-@media(max-width:940px){
+@media(max-width:1180px){
+ .cabecera .wa{order:0;margin-left:auto}
  .js .menu-boton{display:block}
- .cabecera{flex-wrap:wrap}
+ .cabecera{flex-wrap:wrap;gap:10px}
  .cabecera nav{flex-wrap:wrap}
  .js .cabecera nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding-bottom:14px}
  .js .cabecera nav.abierto{display:flex}
 }
 
+@media(max-width:380px){.marca img{width:78px}.cabecera .wa,.menu-boton{font-size:16px;padding-inline:14px}}
 .lima-boton{background:var(--lima);color:var(--noche)}
 .materiales{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:30px 26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
 .materiales svg{display:block;width:150px;height:112px;margin-bottom:12px;font-family:"Letra Vivir Bien","Segoe UI",sans-serif}

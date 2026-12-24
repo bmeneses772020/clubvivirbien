@@ -64,6 +64,13 @@
   const numero = String(C.whatsapp || "").replace(/\D/g, "");
   const hayNumero = /^591\d{8}$/.test(numero);
   const enlace = texto => "https://wa.me/" + numero + "?text=" + encodeURIComponent(texto);
+  /* Botones de WhatsApp siempre visibles: solo si hay un número en configuracion.js. */
+  if (hayNumero) document.querySelectorAll("[data-whatsapp]").forEach(a => {
+    a.href = enlace("Hola, vi la página de Vivir Bien y quisiera más información.");
+    const n = a.querySelector("[data-numero]");
+    if (n) n.textContent = "\u00a0" + numero.slice(3, 6) + " " + numero.slice(6);
+    a.hidden = false;
+  });
   /* La barra de reservar aparece en el celular después de la portada y se esconde al llegar al formulario. */
   const barra = $("barra");
   if (barra) {
