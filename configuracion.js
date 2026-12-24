@@ -4,6 +4,9 @@
    Cambia solo lo que está a la derecha de los dos puntos.
    ============================================================ */
 window.CLUB = {
+  // Melodía de la página. Para quitarla, dejar las comillas vacías: ""
+  musica: "audio/melodia.mp3",
+
 
   // Número de WhatsApp del club, con 591 delante y sin espacios ni signos.
   // Ejemplo: "59170000000". Vacío = no aparece el botón «Seguir por WhatsApp».

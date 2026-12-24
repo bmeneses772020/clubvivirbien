@@ -176,6 +176,42 @@
     document.body.append(s);
   }
 
+  /* ---------- Música: suena mientras la persona está en la página ---------- */
+  if (C.musica) {
+    const leer = (t, k) => { try { return t.getItem(k); } catch (e) { return null; } };
+    const guardar = (t, k, v) => { try { t.setItem(k, v); } catch (e) { /* navegación privada */ } };
+    const melodia = new Audio(), botonMusica = document.createElement("button");
+    let quiere = leer(localStorage, "musica") !== "no";
+    melodia.preload = "none"; melodia.loop = true; melodia.volume = 0.35; melodia.src = C.musica;
+    /* Al pasar de una página a otra continúa donde iba. */
+    const desde = Number(leer(sessionStorage, "musica-segundo")) || 0;
+    if (desde) melodia.addEventListener("loadedmetadata", () => { melodia.currentTime = desde; }, { once: true });
+    addEventListener("pagehide", () => { if (melodia.currentTime) guardar(sessionStorage, "musica-segundo", melodia.currentTime); });
+
+    botonMusica.type = "button"; botonMusica.id = "musica"; botonMusica.className = "musica";
+    const rotular = () => { botonMusica.textContent = melodia.paused ? "♪ Poner música" : "♪ Quitar música"; };
+    ["play", "pause", "error"].forEach(e => melodia.addEventListener(e, rotular));
+    rotular();
+    document.querySelector(".saltar").after(botonMusica);
+
+    /* Los navegadores suelen impedir el sonido hasta el primer toque: se intenta al entrar y, si no se puede, con ese toque. */
+    const primerToque = e => { if (!e.target.closest || !e.target.closest("#musica")) sonar(); };
+    const dejarDeEsperar = () => ["click", "keydown"].forEach(t => document.removeEventListener(t, primerToque));
+    const sonar = () => { if (quiere && !document.hidden) melodia.play().then(dejarDeEsperar, () => {}); };
+    if (quiere) { ["click", "keydown"].forEach(t => document.addEventListener(t, primerToque)); sonar(); }
+
+    botonMusica.addEventListener("click", () => {
+      quiere = melodia.paused;
+      guardar(localStorage, "musica", quiere ? "si" : "no");
+      if (quiere) sonar(); else { dejarDeEsperar(); melodia.pause(); }
+    });
+    /* Se detiene si la persona cambia de pestaña o bloquea el celular, y sigue cuando vuelve. */
+    let sonaba = false;
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) { sonaba = !melodia.paused; melodia.pause(); } else if (sonaba) sonar();
+    });
+  }
+
   /* ---------- Redes ---------- */
   for (const [clave, nombre] of [["facebook", "Facebook"], ["instagram", "Instagram"], ["tiktok", "TikTok"]]) {
     if (!/^https:\/\//.test(C[clave] || "")) continue;
