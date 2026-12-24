@@ -10,7 +10,7 @@ window.CLUB = {
   whatsapp: "",
 
   // Dirección que da Google al conectar la hoja «Solicitudes». Termina en /exec.
-  hojaDeDatos: "",
+  hojaDeDatos: "https://script.google.com/macros/s/AKfycbxPfsEcnH0N1CKqEmlNNUYdgy7I82c__izhPCFs04F0nYZquNBBpPkxBtxG7uGOs20/exec",
 
   // "antes"   = todavía no hay licencia: la página no muestra precios.
   // "abierto" = hay licencia: muestra los precios del archivo precios.js.
